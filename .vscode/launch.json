@@ -1,0 +1,20 @@
+{
+    "version": "0.2.0",
+    "configurations": [        
+        {
+            "name": "Python: Student-Teacher Workflow (with OTLP)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}\\main.py",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}",
+                "OTLP_ENDPOINT": "http://localhost:4317",
+                "AGENT_FRAMEWORK_GENAI_ENABLE_OTEL_DIAGNOSTICS": "true",
+                "AGENT_FRAMEWORK_GENAI_ENABLE_OTEL_DIAGNOSTICS_SENSITIVE": "true",
+                "AGENT_FRAMEWORK_WORKFLOW_ENABLE_OTEL_DIAGNOSTICS": "true"
+            }
+        }
+    ]
+}
